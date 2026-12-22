@@ -1,7 +1,7 @@
 {
   "name": "tofu-field-service",
   "displayName": "Tofu Field Service",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Read-only answers for Tofu Field Service accounts: invoices, estimates, clients, jobs and schedule. Nothing is created, changed or sent.",
   "author": {
     "name": "GetPaid Inc"
