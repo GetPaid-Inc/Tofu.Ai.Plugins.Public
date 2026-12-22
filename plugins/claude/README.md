@@ -1,10 +1,10 @@
 # Tofu Field Service for Claude Code
 
-This plugin is for Tofu Field Service accounts. It lets Claude read one selected business: invoices, estimates, clients, jobs, schedule, team and the business's own price list. It cannot create or change records, send invoices or reminders, or take payments. Use the Tofu app for those actions.
+This plugin is for Tofu Field Service accounts. It lets Claude read all the businesses you own in Tofu: invoices, estimates, clients, jobs, schedule, team and each business's own price list. It cannot create or change records, send invoices or reminders, or take payments. Use the Tofu app for those actions.
 
 ## Connect
 
-After you add the plugin, connect the Tofu connector: sign in with your Tofu account, choose the business and press Allow. Adding the plugin alone gives Claude no access to your data.
+After you add the plugin, connect the Tofu connector: sign in with your Tofu account and press Allow. One connection covers all the businesses you own in Tofu. Adding the plugin alone gives Claude no access to your data.
 
 Ask in your own language, for example:
 
@@ -24,7 +24,7 @@ Ask in your own language, for example:
 
 ## Data sent to Claude
 
-The plugin contains instructions and a connection to the [Tofu MCP server](https://api.tofu.com/mcp). After you allow access, Claude sends tool requests to Tofu. Tofu returns records from the business you selected, subject to your role and plan permissions, and Claude uses those responses to answer your questions.
+The plugin contains instructions and a connection to the [Tofu MCP server](https://api.tofu.com/mcp). After you allow access, Claude sends tool requests to Tofu. Tofu returns records from the businesses you own, subject to your role and plan permissions, and Claude uses those responses to answer your questions.
 
 Responses can include business and client contact details, invoice and estimate contents and balances, jobs and visits, team members, notes and price-list entries. Missing or restricted data is identified in the answer.
 

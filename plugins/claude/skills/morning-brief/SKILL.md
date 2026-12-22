@@ -5,7 +5,7 @@ description: Use when the user asks what needs their attention today or wants a 
 
 # Morning brief
 
-Read the selected business with `get_business` and `get_balances`. If `is_empty` in `getting_started` is true, show its `guide_markdown` in full, preserving every step and URL in the user's language, then stop. Otherwise gather evidence for these blocks and present them in this order:
+Read the business the user asks about with `get_business` and `get_balances`. If `is_empty` in `getting_started` is true, show its `guide_markdown` in full, preserving every step and URL in the user's language, then stop. Otherwise gather evidence for these blocks and present them in this order:
 
 1. Debt and overdue invoices: `search_invoices` with `status` unpaid. Keep currencies separate. Show refunds and disputes returned by `get_balances` separately; do not treat an unverified aggregate as reconciled net debt.
 2. Invoices with no send record in Tofu, as part of unpaid invoices when supported. Sharing by text, link or PDF is not observed; no send record does not prove the document is a draft or was not received.
